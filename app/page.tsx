@@ -14,7 +14,7 @@ export default function Home() {
     <div className="flex items-center gap-3">
 
       <Image
-        src="/images/logoGarageTK.png"
+        src="/images/LogoGarageTK.png"
         alt="Garage TK"
         width={55}
         height={55}
