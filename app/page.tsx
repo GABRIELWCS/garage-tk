@@ -363,20 +363,20 @@ export default function Home() {
           <p>Rua Lírios da Paz, número 713, Loja 2, bairro Âncora</p>
         </div>
 
-        <div className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800">
-          <h3 className="text-red-500 text-xl font-bold mb-2">
-            🕒 Horário
-          </h3>
+         <div className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800">
+           <h3 className="text-red-500 text-xl font-bold mb-4">
+              🕒 Horário
+           </h3>
 
-          <p>Seg. 08:00 - 18:30
-             Ter. 08:00 - 18:30
-             Qua. 08:00 - 18:30
-             Qui. 08:00 - 18:30
-             Sex. 08:00 - 18:30
-             Sab. 08:00 - 12:00
-          </p>
-        </div>
-
+           <p>Segunda: 08:00 - 18:30</p>
+           <p>Terça: 08:00 - 18:30</p>
+           <p>Quarta: 08:00 - 18:30</p>
+           <p>Quinta: 08:00 - 18:30</p>
+           <p>Sexta: 08:00 - 18:30</p>
+           <p>Sábado: 08:00 - 12:00</p>
+           <p>Domingo: Fechado</p>
+          </div>
+          
       </div>
 
 
