@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 export default function Home() {
+  const newLocal = "text-gray-400";
   return (
     <main className="bg-black text-white">
 
@@ -111,30 +112,7 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 
-            <div className="bg-zinc-900 p-8 rounded-2xl border border-zinc-800 hover:border-red-600 hover:-translate-y-2 transition-all duration-300">
-              <div className="text-5xl mb-5">🔧</div>
-              <h3 className="text-2xl font-bold mb-3">Limpeza de Motor</h3>
-              <p className="text-gray-400">
-                Limpeza técnica preservando todos os componentes do veículo.
-              </p>
-            </div>
-
-            <div className="bg-zinc-900 p-8 rounded-2xl border border-zinc-800 hover:border-red-600 hover:-translate-y-2 transition-all duration-300">
-              <div className="text-5xl mb-5">🚗</div>
-              <h3 className="text-2xl font-bold mb-3">Lavagem Técnica</h3>
-              <p className="text-gray-400">
-                Lavagem completa utilizando produtos premium para máxima proteção.
-              </p>
-            </div>
-
-            <div className="bg-zinc-900 p-8 rounded-2xl border border-zinc-800 hover:border-red-600 hover:-translate-y-2 transition-all duration-300">
-              <div className="text-5xl mb-5">🧽</div>
-              <h3 className="text-2xl font-bold mb-3">Higienização Interna</h3>
-              <p className="text-gray-400">
-                Limpeza profunda removendo sujeiras, odores e bactérias.
-              </p>
-            </div>
-
+           
             <div className="bg-zinc-900 p-8 rounded-2xl border border-zinc-800 hover:border-red-600 hover:-translate-y-2 transition-all duration-300">
               <div className="text-5xl mb-5">✨</div>
               <h3 className="text-2xl font-bold mb-3">Polimento</h3>
@@ -158,6 +136,24 @@ export default function Home() {
                 Recupera a transparência e melhora a iluminação do veículo.
               </p>
             </div>
+
+            <div className="bg-zinc-900 p-8 rounded-2xl border border-zinc-800 hover:border-red-600 hover:-translate-y-2 transition-all duration-300">
+              <div className="text-5xl mb-5">🎨</div>
+              <h3 className="text-2xl font-bold mb-3">Pintura Geral</h3>
+              <p className={newLocal}>
+                Pintura automotiva completa com acabamento profissional e alta qualidade.
+              </p>
+            </div>
+
+            <div className="bg-zinc-900 p-8 rounded-2xl border border-zinc-800 hover:border-red-600 hover:-translate-y-2 transition-all duration-300">
+              <div className="text-5xl mb-5">🖌️</div>
+              <h3 className="text-2xl font-bold mb-3">Retoque</h3>
+              <p className="text-gray-400">
+                Correção de riscos, pequenas avarias e imperfeições na pintura.
+              </p>
+            </div>
+
+            
 
           </div>
 
